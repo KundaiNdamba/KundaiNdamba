@@ -22,6 +22,7 @@ I am a Security Operations Analyst seeking to apply expertise in Microsoft Senti
 <img src="https://img.shields.io/badge/-CC-006400?&style=for-the-badge&logoColor=white" />
 <img src="https://img.shields.io/badge/-AZ--900-0078D4?&style=for-the-badge&logo=microsoftazure&logoColor=white" />
 <img src="https://img.shields.io/badge/-SC--900-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
+<img src="https://img.shields.io/badge/-SC--200-0078D4?&style=for-the-badge&logo=microsoft&logoColor=white" />
 </div>
 
 
