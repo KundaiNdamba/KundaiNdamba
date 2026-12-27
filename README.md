@@ -1,5 +1,5 @@
 # Hello, I'm Kundai
-<a href="www.linkedin.com/in/kundai-ndambakuwa"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="www.linkedin.com/in/kundai-ndambakuwa-a34b49340"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="https://www.credly.com/users/kundai-ndambakuwa"><img src="https://img.shields.io/badge/-Credly-FF6B00?&style=for-the-badge&logo=credly&logoColor=white" /></a>
 
 Cloud and Cybersecurity enthusiast focused on protecting modern infrastructure.
